@@ -80,11 +80,3 @@ KAFKA_INTER_BROKER_LISTENER_NAME: INTERNAL
 De este modo, los scripts en Python del anfitrión seguirán conectándose a `localhost:9092`, mientras que Spark Structured Streaming leerá desde `kafka:29092` (o `friosur-kafka:29092`) dentro de la red interna de Docker [3].
 
 ---
-
-## 4. Referencias (Formato IEEE)
-
-[1] Apache Software Foundation, "HDFS Architecture Guide," *Apache Hadoop Documentation*, 2024. [En línea]. Disponible en: https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-hdfs/HdfsDesign.html
-
-[2] Apache Software Foundation, "Apache Kafka 4.0 Documentation: Design & Implementation," *Apache Kafka Official Docs*, 2025. [En línea]. Disponible en: https://kafka.apache.org/40/documentation/#design
-
-[3] R. Moffatt, "Kafka Listeners – Explained," *Confluent Developer Blog*, 2023. [En línea]. Disponible en: https://www.confluent.io/blog/kafka-listeners-explained/
