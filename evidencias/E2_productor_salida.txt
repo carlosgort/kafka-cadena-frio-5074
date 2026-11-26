@@ -1,0 +1,67 @@
+(.venv) PS C:\Users\EXPERTO\Desktop\lab_kafka> python src/productor_frio.py
+Iniciando simulación de telemetría hacia el topic 'telemetria-frio'...
+
+[OK]     Vehículo: CAM-01 | Temp: -19.3 °C | Partición: 2 | Offset: 0
+[OK]     Vehículo: CAM-02 | Temp: -20.5 °C | Partición: 1 | Offset: 0
+[ALERTA] Vehículo: CAM-03 | Temp: -15.8 °C | Partición: 0 | Offset: 0
+[OK]     Vehículo: CAM-04 | Temp: -21.9 °C | Partición: 1 | Offset: 1
+[OK]     Vehículo: CAM-01 | Temp: -21.3 °C | Partición: 2 | Offset: 1
+[OK]     Vehículo: CAM-02 | Temp: -19.4 °C | Partición: 1 | Offset: 2
+[OK]     Vehículo: CAM-03 | Temp: -19.4 °C | Partición: 0 | Offset: 1
+[OK]     Vehículo: CAM-04 | Temp: -18.5 °C | Partición: 1 | Offset: 3
+[OK]     Vehículo: CAM-01 | Temp: -21.0 °C | Partición: 2 | Offset: 2
+[OK]     Vehículo: CAM-02 | Temp: -20.1 °C | Partición: 1 | Offset: 4
+[OK]     Vehículo: CAM-03 | Temp: -18.5 °C | Partición: 0 | Offset: 2
+[OK]     Vehículo: CAM-04 | Temp: -18.6 °C | Partición: 1 | Offset: 5
+[OK]     Vehículo: CAM-01 | Temp: -21.2 °C | Partición: 2 | Offset: 3
+[OK]     Vehículo: CAM-02 | Temp: -18.7 °C | Partición: 1 | Offset: 6
+[OK]     Vehículo: CAM-03 | Temp: -20.0 °C | Partición: 0 | Offset: 3
+[OK]     Vehículo: CAM-04 | Temp: -19.1 °C | Partición: 1 | Offset: 7
+[ALERTA] Vehículo: CAM-01 | Temp: -14.7 °C | Partición: 2 | Offset: 4
+[OK]     Vehículo: CAM-02 | Temp: -21.8 °C | Partición: 1 | Offset: 8
+[OK]     Vehículo: CAM-03 | Temp: -19.6 °C | Partición: 0 | Offset: 4
+[OK]     Vehículo: CAM-04 | Temp: -21.9 °C | Partición: 1 | Offset: 9
+[OK]     Vehículo: CAM-01 | Temp: -20.5 °C | Partición: 2 | Offset: 5
+[OK]     Vehículo: CAM-02 | Temp: -19.1 °C | Partición: 1 | Offset: 10
+[ALERTA] Vehículo: CAM-03 | Temp: -17.3 °C | Partición: 0 | Offset: 5
+[OK]     Vehículo: CAM-04 | Temp: -21.6 °C | Partición: 1 | Offset: 11
+[OK]     Vehículo: CAM-01 | Temp: -20.2 °C | Partición: 2 | Offset: 6
+[OK]     Vehículo: CAM-02 | Temp: -20.1 °C | Partición: 1 | Offset: 12
+[OK]     Vehículo: CAM-03 | Temp: -20.5 °C | Partición: 0 | Offset: 6
+[OK]     Vehículo: CAM-04 | Temp: -19.5 °C | Partición: 1 | Offset: 13
+[OK]     Vehículo: CAM-01 | Temp: -19.8 °C | Partición: 2 | Offset: 7
+[OK]     Vehículo: CAM-02 | Temp: -19.3 °C | Partición: 1 | Offset: 14
+[OK]     Vehículo: CAM-03 | Temp: -20.3 °C | Partición: 0 | Offset: 7
+[OK]     Vehículo: CAM-04 | Temp: -20.3 °C | Partición: 1 | Offset: 15
+[OK]     Vehículo: CAM-01 | Temp: -20.5 °C | Partición: 2 | Offset: 8
+[OK]     Vehículo: CAM-02 | Temp: -19.4 °C | Partición: 1 | Offset: 16
+[ALERTA] Vehículo: CAM-03 | Temp: -15.8 °C | Partición: 0 | Offset: 8
+[OK]     Vehículo: CAM-04 | Temp: -21.0 °C | Partición: 1 | Offset: 17
+[OK]     Vehículo: CAM-01 | Temp: -18.6 °C | Partición: 2 | Offset: 9
+[OK]     Vehículo: CAM-02 | Temp: -18.5 °C | Partición: 1 | Offset: 18
+[ALERTA] Vehículo: CAM-03 | Temp: -14.6 °C | Partición: 0 | Offset: 9
+[OK]     Vehículo: CAM-04 | Temp: -19.5 °C | Partición: 1 | Offset: 19
+[OK]     Vehículo: CAM-01 | Temp: -21.9 °C | Partición: 2 | Offset: 10
+[OK]     Vehículo: CAM-02 | Temp: -19.4 °C | Partición: 1 | Offset: 20
+[OK]     Vehículo: CAM-03 | Temp: -20.4 °C | Partición: 0 | Offset: 10
+[ALERTA] Vehículo: CAM-04 | Temp: -15.5 °C | Partición: 1 | Offset: 21
+[OK]     Vehículo: CAM-01 | Temp: -21.6 °C | Partición: 2 | Offset: 11
+[OK]     Vehículo: CAM-02 | Temp: -21.6 °C | Partición: 1 | Offset: 22
+[OK]     Vehículo: CAM-03 | Temp: -18.8 °C | Partición: 0 | Offset: 11
+[OK]     Vehículo: CAM-04 | Temp: -18.6 °C | Partición: 1 | Offset: 23
+[OK]     Vehículo: CAM-01 | Temp: -20.1 °C | Partición: 2 | Offset: 12
+[ALERTA] Vehículo: CAM-02 | Temp: -17.1 °C | Partición: 1 | Offset: 24
+[OK]     Vehículo: CAM-03 | Temp: -19.7 °C | Partición: 0 | Offset: 12
+[OK]     Vehículo: CAM-04 | Temp: -21.2 °C | Partición: 1 | Offset: 25
+[OK]     Vehículo: CAM-01 | Temp: -18.7 °C | Partición: 2 | Offset: 13
+[OK]     Vehículo: CAM-02 | Temp: -21.2 °C | Partición: 1 | Offset: 26
+[OK]     Vehículo: CAM-03 | Temp: -20.2 °C | Partición: 0 | Offset: 13
+[ALERTA] Vehículo: CAM-04 | Temp: -14.4 °C | Partición: 1 | Offset: 27
+[OK]     Vehículo: CAM-01 | Temp: -19.4 °C | Partición: 2 | Offset: 14
+[OK]     Vehículo: CAM-02 | Temp: -19.0 °C | Partición: 1 | Offset: 28
+[OK]     Vehículo: CAM-03 | Temp: -18.7 °C | Partición: 0 | Offset: 14
+[OK]     Vehículo: CAM-04 | Temp: -20.9 °C | Partición: 1 | Offset: 29
+
+-- RESUMEN EMISIÓN --
+Total eventos -> 60
+Anomalías emitidas (temp > -18°C) -> 8
